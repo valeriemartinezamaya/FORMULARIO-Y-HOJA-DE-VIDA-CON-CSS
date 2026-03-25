@@ -1,0 +1,181 @@
+body{
+
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f4f4f4;
+
+}
+
+/* imagen superior */
+
+.hero{
+
+background-image:url("img.jpg");
+background-size:cover;
+background-position:center;
+
+height:260px;
+display:flex;
+align-items:center;
+justify-content:center;
+
+color:white;
+
+}
+
+.hero h1{
+
+font-size:32px;
+background:rgba(0,0,0,0.4);
+padding:10px 20px;
+border-radius:4px;
+
+}
+
+/* formulario */
+
+.formulario{
+
+width:520px;
+background:white;
+
+margin:-70px auto 40px auto;
+
+padding:30px;
+
+border-radius:5px;
+
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+
+}
+
+/* labels */
+
+label{
+
+display:block;
+margin-top:15px;
+font-weight:bold;
+
+}
+
+/* inputs */
+
+input, textarea{
+
+width:100%;
+padding:8px;
+
+margin-top:5px;
+
+border:1px solid #ccc;
+border-radius:3px;
+
+}
+
+/* filas */
+
+.fila{
+
+display:flex;
+gap:10px;
+
+}
+
+.fila input{
+
+flex:1;
+
+}
+
+/* intereses */
+
+.opcion{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.opcion label{
+position:relative;
+top:-2px;
+}
+
+.opcion input{
+width:16px;
+height:16px;
+}
+/* subtitulo */
+
+h3{
+
+margin-top:25px;
+
+}
+
+/* botón */
+
+.boton {
+    display: flex;
+    justify-content: center;
+    align-items: center; /* 🔥 esto los alinea perfectamente */
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* convertir el <a> en botón */
+.link-btn {
+    background: #00bcd4;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.link-btn:hover {
+    background: #007c91;
+}
+
+button{
+
+background:#4400ff;
+color:white;
+
+border:none;
+
+padding:10px 30px;
+
+border-radius:4px;
+
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#1d4fa3;
+
+}
+
+.ver-hoja-vida {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.ver-hoja-vida button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.ver-hoja-vida button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}

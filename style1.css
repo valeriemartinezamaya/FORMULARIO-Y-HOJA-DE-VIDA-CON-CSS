@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    background: #e5e7eb;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* TARJETA */
+.card {
+    display: flex;
+    width: 850px;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+/* IZQUIERDA */
+.left {
+    width: 35%;
+    background: #111827;
+    color: white;
+    padding: 25px;
+}
+
+.foto {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.foto img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 5px solid #1f2937;
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section h3 {
+    font-size: 13px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #374151;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.section p {
+    font-size: 12px;
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* DERECHA */
+.right {
+    width: 65%;
+    padding: 30px;
+}
+
+.right h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.right h2 {
+    margin: 5px 0 20px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* BLOQUES */
+.block {
+    margin-bottom: 20px;
+}
+
+.block h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.block h3 span {
+    color: black;
+    margin-right: 5px;
+}
+
+.block p {
+    font-size: 13px;
+    color: #374151;
+    line-height: 1.5;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.ver-hoja-vida {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.ver-hoja-vida button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.ver-hoja-vida button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
